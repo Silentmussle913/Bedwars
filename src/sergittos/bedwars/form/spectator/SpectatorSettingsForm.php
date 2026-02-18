@@ -6,11 +6,11 @@ declare(strict_types=1);
 namespace sergittos\bedwars\form\spectator;
 
 
-use dresnite\EasyUI\element\Label;
-use dresnite\EasyUI\element\Slider;
-use dresnite\EasyUI\element\Toggle;
-use dresnite\EasyUI\utils\FormResponse;
-use dresnite\EasyUI\variant\CustomForm;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\element\Label;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\element\Slider;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\element\Toggle;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\utils\FormResponse;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\variant\CustomForm;
 use pocketmine\player\Player;
 use sergittos\bedwars\session\Session;
 

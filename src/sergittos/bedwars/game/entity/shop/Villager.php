@@ -6,7 +6,7 @@ declare(strict_types=1);
 namespace sergittos\bedwars\game\entity\shop;
 
 
-use dresnite\EasyUI\Form;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\Form;
 use pocketmine\entity\Entity;
 use pocketmine\entity\EntitySizeInfo;
 use pocketmine\event\entity\EntityDamageByChildEntityEvent;

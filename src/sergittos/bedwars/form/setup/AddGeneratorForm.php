@@ -6,9 +6,9 @@ declare(strict_types=1);
 namespace sergittos\bedwars\form\setup;
 
 
-use dresnite\EasyUI\element\Dropdown;
-use dresnite\EasyUI\element\Option;
-use dresnite\EasyUI\utils\FormResponse;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\element\Dropdown;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\element\Option;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\utils\FormResponse;
 use pocketmine\player\Player;
 use sergittos\bedwars\form\CustomForm;
 use sergittos\bedwars\game\generator\GeneratorType;

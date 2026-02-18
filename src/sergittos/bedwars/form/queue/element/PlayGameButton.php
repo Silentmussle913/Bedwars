@@ -6,7 +6,7 @@ declare(strict_types=1);
 namespace sergittos\bedwars\form\queue\element;
 
 
-use dresnite\EasyUI\element\Button;
+use sergittos\bedwars\libs\_98ecb548f4f27459\dresnite\EasyUI\element\Button;
 use pocketmine\player\Player;
 use pocketmine\utils\TextFormat;
 use sergittos\bedwars\game\Game;
